@@ -81,7 +81,7 @@
 
 ### Implemented image classification with CNN model on monkey species dataset.
 
-![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey.png?raw=true)
+* Unzipping the dataset
 
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey1.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey1.png?raw=true)
 
@@ -89,28 +89,34 @@
 
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey3.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey3.png?raw=true)
 
+* CNN model for Image classification.
+
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey4.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey4.png?raw=true)
+
+* Accuracy and Loss curves.
 
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey5.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey5.png?raw=true)
 
-
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3b.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3b.JPG?raw=true)
-
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3c.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3c.JPG?raw=true)
-
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3d.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3d.JPG?raw=true)
-
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3f.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3f.JPG?raw=true)
-
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3h.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3h.JPG?raw=true)
-
+* We got accuracy around 98%.
 
 
 **QUESTION-4**
 
-* we used multiple regression model and used one hot encoding on the chosen dataset and reported the RMSE and R2
+### Implemented CNN model on movie-reviews dataset from rotten tomatoes.
 
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/4.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/4.JPG?raw=true)
+* Pre processing the data before feeding into the model
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/preprocess%204&5.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/preprocess%204&5.png?raw=true)
+
+* Model building
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/cnn%20model.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/cnn%20model.png?raw=true)
+
+* Accuracy
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/cnn.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/cnn.png?raw=true)
+
+**QUESTION-5**
+
 
 
 
