@@ -2,7 +2,7 @@
 ## *Lab Assignment-2*
 *TEAM ID :8*
 
-*VIDEO 🔗 : [https://drive.google.com/open?id=1tYUE3xBI1vcLOAXXxmB6bfatGTo93RWs](https://drive.google.com/open?id=1tYUE3xBI1vcLOAXXxmB6bfatGTo93RWs)
+*VIDEO 🔗 : 
 
 *NAME 1: Nimmagadda Sudheer*
 
@@ -23,27 +23,56 @@
 * Team member-2: completed question 2 and other half part in 3rd question.
 * Team member-3: completed question 4 and documentation.
 
-# Datasets
-
-* [http://archive.ics.uci.edu/ml/machine-learning-databases/postoperative-patient-data/post-operative.names](http://archive.ics.uci.edu/ml/machine-learning-databases/postoperative-patient-data/post-operative.names)
-
-* [https://archive.ics.uci.edu/ml/machine-learning-databases/00476/](https://archive.ics.uci.edu/ml/machine-learning-databases/00476/)
-
-* [http://archive.ics.uci.edu/ml/datasets/Servo](http://archive.ics.uci.edu/ml/datasets/Servo)
-
-## Evaluation and Discussion 
-
 **QUESTION-1**
 
-* We used one hot encoding for categorical features and mean technique for handling null Values.
-* SVM classifier got more accuracy than other two classifiers for post operative patient data.
+* We build a sequential model on linear regression using Keras. we have taken crime dataset from data.gov to implement linear regression in Keras.
 
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/1.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/1.JPG?raw=true)
+1. Graph on Tensor board.
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear%20tensor%20board.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear%20tensor%20board.png?raw=true)
+
+2. plot loss
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear.png?raw=true)
+
+* plot after changing learning rate, batch size and optimizer
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear2.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear2.png?raw=true)
+
 
 **QUESTION-2**
 
-* We used elbow method to find optimal number of clusters and evaluated the silhouette score.
-* we visualized the clusters using matplot lib
+* Implemented Logistic regression on heart-disease dataset in Keras.
+
+1. Normalizing the data
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/Screen%20Shot%202019-04-30%20at%209.20.46%20PM.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/Screen%20Shot%202019-04-30%20at%209.20.46%20PM.png?raw=true)
+
+* plots
+
+* Accuracy
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20accuracy.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20accuracy.png?raw=true)
+
+* Loss
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20loss.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20loss.png?raw=true)
+
+* precision
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20precision.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20precision.png?raw=true)
+
+2. Loss on Tensor board
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20tensor%20board.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20tensor%20board.png?raw=true)
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20tensor%20board1.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20tensor%20board1.png?raw=true)
+
+3. After changing activation function, optimizer and learning rate the accuracy and loss are recorded as follows.
+
+* Loss
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/log2%20_loss.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/log2%20_loss.png?raw=true)
+
+* Accuracy
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/log2_accuracy.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/log2_accuracy.png?raw=true)
+
 
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2.JPG?raw=true)
 
