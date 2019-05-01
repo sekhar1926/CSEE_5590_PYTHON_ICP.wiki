@@ -25,7 +25,7 @@
 
 **QUESTION-1**
 
-* We build a sequential model on linear regression using Keras. we have taken crime dataset from data.gov to implement linear regression in Keras.
+### We build a sequential model on linear regression using Keras. we have taken crime dataset from data.gov to implement linear regression in Keras.
 
 1. Graph on Tensor board.
 
@@ -35,28 +35,30 @@
 
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear.png?raw=true)
 
-* plot after changing learning rate, batch size and optimizer
+### plot after changing learning rate, batch size and optimizer
 
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear2.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/linear2.png?raw=true)
+
+* After changing the parameters like learning rate, optimizer, activation function and batch size the accuracy decreases in every case.
 
 
 **QUESTION-2**
 
-* Implemented Logistic regression on heart-disease dataset in Keras.
+### Implemented Logistic regression on heart-disease dataset in Keras.
 
 1. Normalizing the data
 
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/Screen%20Shot%202019-04-30%20at%209.20.46%20PM.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/Screen%20Shot%202019-04-30%20at%209.20.46%20PM.png?raw=true)
 
-* plots
+### plots
 
-* Accuracy
+### Accuracy
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20accuracy.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20accuracy.png?raw=true)
 
-* Loss
+### Loss
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20loss.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20loss.png?raw=true)
 
-* precision
+### precision
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20precision.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/logistic%20precision.png?raw=true)
 
 2. Loss on Tensor board
@@ -67,21 +69,30 @@
 
 3. After changing activation function, optimizer and learning rate the accuracy and loss are recorded as follows.
 
-* Loss
+### Loss
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/log2%20_loss.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/log2%20_loss.png?raw=true)
 
-* Accuracy
+### Accuracy
 ![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/log2_accuracy.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/log2_accuracy.png?raw=true)
 
-
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2.JPG?raw=true)
-
-![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2a.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/2a.JPG?raw=true)
+* After changing hyper parameters such as optimizer, activation function and learning rate the accuracy decreased.
 
 **QUESTION-3**
 
-* Initially we read data from file and tokenized the text into words and applied lemmatization on each word.
-* we also extracted top 10 trigrams based on their count and displayed the sentences with the most repeated trigrams.
+### Implemented image classification with CNN model on monkey species dataset.
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey.png?raw=true)
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey1.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey1.png?raw=true)
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey2.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey2.png?raw=true)
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey3.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey3.png?raw=true)
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey4.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey4.png?raw=true)
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey5.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/monkey5.png?raw=true)
+
 
 ![https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3b.JPG?raw=true](https://github.com/nimms9/CSEE5590_Python_ICP/blob/master/Lab-2/Documentation/3b.JPG?raw=true)
 
