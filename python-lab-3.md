@@ -1,5 +1,5 @@
 # *Python and Deep Learning*
-## *Lab Assignment-2*
+## *Lab Assignment-3*
 *TEAM ID :8*
 
 *VIDEO 🔗 : 
