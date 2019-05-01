@@ -16,12 +16,47 @@
 
 *ID: 15*
 
+## Introduction
+
+* The following assignment focus on how to use Keras Library and also how to build deep learning models for different types of data.
+
+* In this assignment we focus on building neural network models.
+
+## Objectives
+
+* Familiarity in using Keras library.
+
+* Preprocessing the data before feeding it to the model.
+
+* Building CNN models.
+
+* changing the hyper parameters[activation functions, Optimizer, Learning Rate, Batch size].
+
+## Approaches
+
+* Building sequential model using Keras for both linear and logistic regression.
+
+* Building CNN models for Image classification and movie reviews dataset.
+
+* Building LSTM model for movie reviews dataset.
+
+* changing hyper parameters to attain good accuracy.
+
+## Datasets
+
+* [https://www.kaggle.com/ronitf/heart-disease-uci](https://www.kaggle.com/ronitf/heart-disease-uci)
+
+* [https://www.kaggle.com/slothkong/10-monkey-species](https://www.kaggle.com/slothkong/10-monkey-species)
+
+* [https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data](https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data)
 
 ## Workflow
 
-* Team member-1: completed question 1, half part in 3rd question and video.
-* Team member-2: completed question 2 and other half part in 3rd question.
-* Team member-3: completed question 4 and documentation.
+* Team member-1: completed question 1,2 and video.
+* Team member-2: completed question 4,5,6 and documentation.
+* Team member-3: completed question 3 and documentation.
+
+## Evaluation and Discussion
 
 **QUESTION-1**
 
