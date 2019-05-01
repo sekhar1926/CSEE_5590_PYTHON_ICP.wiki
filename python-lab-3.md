@@ -117,15 +117,41 @@
 
 **QUESTION-5**
 
+### Implemented LSTM model on movie reviews dataset from rotten tomatoes.
+
+* Preprocessing dataset
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/preprocess%204&5.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/preprocess%204&5.png?raw=true)
+
+* LSTM Model building
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/lstm.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/lstm.png?raw=true)
+
+* Accuracy
+
+![https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/lstm3.png?raw=true](https://github.com/sekhar1926/CSEE_5590_PYTHON_ICP/blob/master/lab-3/Documentation/lstm3.png?raw=true)
+
+
+**QUESTION-6**
+
+* We built both the CNN and LSTM models on movie reviews dataset.
+* Among them CNN model got better accuracy than LSTM model.
+* Accuracy for CNN model = 80%
+* Accuracy for LSTM model = 78%
+* For both the models we have tried different hyper parameters and we recorded the best accuracy for both the models.
 
 
 
+**REFERENCES**
 
-* **REFERENCES**
+* [https://towardsdatascience.com/building-a-convolutional-neural-network-cnn-in-keras-329fbbadc5f5](https://towardsdatascience.com/building-a-convolutional-neural-network-cnn-in-keras-329fbbadc5f5)
 
-1. [https://stackoverflow.com/questions/tagged/python](https://stackoverflow.com/questions/tagged/python)
+* [https://stackoverflow.com/questions/35861482/nltk-lookup-error/35862172](https://stackoverflow.com/questions/35861482/nltk-lookup-error/35862172)
 
-2.[https://docs.python.org/3/](https://docs.python.org/3/)
+* [https://richliao.github.io/supervised/classification/2016/11/26/textclassifier-convolutional/](https://richliao.github.io/supervised/classification/2016/11/26/textclassifier-convolutional/)
+
+
+
 
 
                                                          THE END
