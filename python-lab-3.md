@@ -2,7 +2,7 @@
 ## *Lab Assignment-3*
 *TEAM ID :8*
 
-*VIDEO 🔗 : 
+*VIDEO 🔗 : [https://drive.google.com/open?id=191SI32aZuLJlWmGRFjvRFqHWbHC7UjZ9](https://drive.google.com/open?id=191SI32aZuLJlWmGRFjvRFqHWbHC7UjZ9)
 
 *NAME 1: Nimmagadda Sudheer*
 
